@@ -20,7 +20,7 @@
 | column name        | data type | details               |
 |--------------------|-----------|-----------------------|
 | id                 | integer   | not null, primary key |
-| usersId            | integer   | not null, Foreign key |
+| userId            | integer   | not null, Foreign key |
 | address            | string    | not null, unique      |
 | city               | string    | not null, unique      |
 | state              | string    | not null              |
@@ -36,8 +36,8 @@
 | column name        | data type | details               |
 |--------------------|-----------|-----------------------|
 | id                 | integer   | not null, primary key |
-| testsId            | integer   | not null, Foreign key |
-| usersId            | integer   | not null, Foreign key |
+| testId            | integer   | not null, Foreign key |
+| userId            | integer   | not null, Foreign key |
 | startDate          | datetime  | not null              |
 | createdAt          | timestamp | not null              |
 | updatedAt          | timestamp | not null              |
@@ -47,8 +47,8 @@
 | column name        | data type | details               |
 |--------------------|-----------|-----------------------|
 | id                 | integer   | not null, primary key |
-| usersId            | integer   | not null, Foreign key |
-| testsId            | integer   | not null, Foreign key |
+| userId            | integer   | not null, Foreign key |
+| testId            | integer   | not null, Foreign key |
 | review             | string    | not null              |
 | rating             | integer   | not null              |
 | createdAt          | timestamp | not null              |
@@ -59,7 +59,7 @@
 | column name        | data type | details               |
 |--------------------|-----------|-----------------------|
 | id                 | integer   | not null, primary key |
-| testsId            | integer   | not null, Foreign key |
+| testId            | integer   | not null, Foreign key |
 | url                | string    | not null              |
 | createdAt          | timestamp | not null              |
 | updatedAt          | timestamp | not null              |
