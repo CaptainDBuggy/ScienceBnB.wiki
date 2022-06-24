@@ -1,9 +1,9 @@
 ``` 
 store = {
     session: {},
-    courts: {
-        courtId: {
-            courtData,
+    tests: {
+        testsId: {
+            testsData,
             reviews:{
                 reviewId: {
                         reviewData,
@@ -14,11 +14,11 @@ store = {
         },
         optionalOrderedList: []
     }
-    bookings: {
-        bookingId: {
-            bookingData,
-            user: {userData of user that booked}.
-            spot: {spotData for the booking}
+    enroll: {
+        enrollId: {
+            enrollData,
+            subject: {subjectData of user that booked}.
+            test: {testData for the booking}
         },
         optionalOrderedList: []
     }
