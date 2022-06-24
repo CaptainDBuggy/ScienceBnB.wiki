@@ -1,7 +1,7 @@
 # DB Diagram
 ![Untitled](https://user-images.githubusercontent.com/100966144/175612600-2e15598c-f73b-4ca1-aabc-0f6a76984722.png)
 
-# Subjects Table
+# Users Table
 
 | column name        | data type | details               |
 |--------------------|-----------|-----------------------|
@@ -18,7 +18,7 @@
 | column name        | data type | details               |
 |--------------------|-----------|-----------------------|
 | id                 | integer   | not null, primary key |
-| subjectsId         | integer   | not null, Foreign key |
+| usersId            | integer   | not null, Foreign key |
 | address            | string    | not null, unique      |
 | city               | string    | not null, unique      |
 | state              | string    | not null              |
@@ -35,7 +35,7 @@
 |--------------------|-----------|-----------------------|
 | id                 | integer   | not null, primary key |
 | testsId            | integer   | not null, Foreign key |
-| subjectsId         | integer   | not null, Foreign key |
+| usersId            | integer   | not null, Foreign key |
 | startDate          | datetime  | not null              |
 | createdAt          | timestamp | not null              |
 | updatedAt          | timestamp | not null              |
@@ -45,7 +45,7 @@
 | column name        | data type | details               |
 |--------------------|-----------|-----------------------|
 | id                 | integer   | not null, primary key |
-| subjectsId         | integer   | not null, Foreign key |
+| usersId            | integer   | not null, Foreign key |
 | testsId            | integer   | not null, Foreign key |
 | review             | string    | not null              |
 | rating             | integer   | not null              |
