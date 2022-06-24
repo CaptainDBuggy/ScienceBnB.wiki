@@ -1,4 +1,4 @@
-# 1. Subject Account Creation
+# 1. User Account Creation
 
  * Users will be able to sign-up for the site. Login in at a later date and Logout.
  * When making the account Users will be able to select if they are a scientist or not. (Only Scientist post Tests)
@@ -7,7 +7,7 @@
 # 2. Tests
 
 * Logged in scientist can post new test and edit them.
-* Logged in Subjects can sign up for test.
+* Logged in Users can sign up for test.
 * Tests will be listed on the homepage
 * Users must be logged in to do more than view tests.
 * Tests will have images and some details about the tests.
