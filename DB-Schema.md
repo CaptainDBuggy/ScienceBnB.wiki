@@ -1,5 +1,6 @@
 # DB Diagram
-![Untitled (1)](https://user-images.githubusercontent.com/100966144/175720596-8919c18e-2f98-4f92-9e67-1045459c5dc2.png)
+![Untitled (2)](https://user-images.githubusercontent.com/100966144/175720687-8da411b3-6159-4d51-a9c2-5d712af0a939.png)
+
 
 
 # Users Table
