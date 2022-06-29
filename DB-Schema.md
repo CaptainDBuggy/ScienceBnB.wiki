@@ -1,5 +1,6 @@
 # DB Diagram
-![Untitled (3)](https://user-images.githubusercontent.com/100966144/175732425-087fe786-3669-44eb-b37a-7706b23a3dd8.png)
+![Untitled (4)](https://user-images.githubusercontent.com/100966144/176546755-7d13bd1c-fcb6-470e-a093-b9222673a779.png)
+
 
 
 
@@ -51,15 +52,5 @@
 | testId            | integer   | not null, Foreign key |
 | review             | string    | not null              |
 | rating             | integer   | not null              |
-| createdAt          | timestamp | not null              |
-| updatedAt          | timestamp | not null              |
-
-# Images Table
-
-| column name        | data type | details               |
-|--------------------|-----------|-----------------------|
-| id                 | integer   | not null, primary key |
-| testId            | integer   | not null, Foreign key |
-| url                | string    | not null              |
 | createdAt          | timestamp | not null              |
 | updatedAt          | timestamp | not null              |
