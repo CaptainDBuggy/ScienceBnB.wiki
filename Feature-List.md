@@ -19,7 +19,7 @@
 * Users can write, modify, and delete reviews.
 * Users will also attached a 1-5 review number.
 * Users can delete reviews.
-* Only Logged in Users can post reviews, but any user logged in or not can view reviews.
+* Only Logged in Users can post reviews.
 
 # 4. Enroll
 * *In-Development*
